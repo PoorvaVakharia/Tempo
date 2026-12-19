@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleExecutable</key><string>Tempo</string>
+<key>CFBundleName</key><string>Tempo</string>
+<key>CFBundleIdentifier</key><string>local.tempo.focus</string>
+<key>CFBundleIconFile</key><string>Tempo</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleVersion</key><string>1</string>
+<key>CFBundleShortVersionString</key><string>1.0</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSCameraUsageDescription</key><string>Tempo checks for a face during long intervals on this Mac. No images are saved.</string>
+</dict></plist>
